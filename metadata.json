@@ -1,0 +1,6 @@
+{
+  "name": "Kinetic Pulse",
+  "description": "A high-performance glassmorphic biometric dashboard that tracks activity, sleep, and cardiovascular health with AI coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
